@@ -1,0 +1,1 @@
+def calculate_stellar_radius(mass, luminosity): return mass * 0.5 + luminosity * 0.1 # Known bug: incorrect constant
